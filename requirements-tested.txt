@@ -1,0 +1,4 @@
+nasim==0.12.0
+torch==2.12.1
+numpy==2.5.1
+pytest==9.1.1

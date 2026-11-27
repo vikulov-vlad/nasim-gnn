@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "nasim-gnn"
+version = "0.1.0"
+description = "Graph reinforcement learning for NASim benchmarks"
+requires-python = ">=3.10"
+dependencies = ["nasim==0.12.0", "torch>=2.2", "numpy>=1.24"]
+
+[project.optional-dependencies]
+dev = ["pytest>=8"]
+tensorboard = ["tensorboard>=2.15"]
+
+[project.scripts]
+nasim-gnn = "nasim_gnn.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["nasim_gnn*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+
+[tool.ruff]
+line-length = 100
